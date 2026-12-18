@@ -2,11 +2,11 @@
 Contributors: crmperks, sbazzi, asif876
 Tags: quickbooks, woocommerce quickbooks integration, woocommerce quickbooks, quickbooks online and woocommerce, connect woocommerce to quickbooks
 Requires at least: 3.8
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.3.5
 Version: 1.3.5
 WC requires at least: 3.0
-WC tested up to: 11.0
+WC tested up to: 11.3
 Requires PHP: 5.3
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
